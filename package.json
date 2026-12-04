@@ -1,0 +1,9 @@
+{
+  "name": "cherie-cherie-hallandale-beach-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cherie Cherie — Hallandale Beach FL — French-inspired burger concept, pre-open targeting early January 2027 (template v2)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
