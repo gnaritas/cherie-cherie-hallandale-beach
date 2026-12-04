@@ -73,6 +73,8 @@ async function handleContact(req, res) {
   const name = clean(f.name, 120), phone = clean(f.phone, 40), email = clean(f.email, 160), message = clean(f.message, 2000);
   if (!name || !message) return formError(res, "Please add your name and a message.");
   if (email && !EMAIL_RE.test(email)) return formError(res, "That email address doesn't look right.");
+  // canonical CONTACT line (ivy-on-spring 12-03 class): form submits are funnel-visible
+  console.log("CONTACT " + SITE + " " + JSON.stringify({ name, phone, email, message: message.slice(0, 300), t: new Date().toISOString() }));
   const key = process.env.BREVO_API_KEY || "";
   const alias = process.env.MAIL_ALIAS || "jarvis+websites@onsmalltalk.com";
   const toEmail = process.env.MAIL_TO || "jarvis+websites@onsmalltalk.com";
