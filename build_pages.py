@@ -124,7 +124,7 @@ def navhtml(active=None):
     return (
         '<a class="skip" href="#main">Skip to content</a>'
         '<header class="top">'
-        '<div class="strip"><span>Opening early January 2027 in Hallandale Beach</span>'
+        '<div class="strip"><span>Opening early January 2027 in Hallandale Beach</span> · '
         '<a href="/contact">Plan a visit</a></div>'
         '<nav class="nav" aria-label="Main">'
         f'<a class="brand" href="/">{CHERRY_MARK}<span>Cherie Cherie</span></a>'
